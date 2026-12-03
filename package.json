@@ -1,8 +1,8 @@
 {
   "private": true,
   "engines": {
-    "node": "22.18.0",
-    "pnpm": "10.14.0"
+    "node": "24.23.0",
+    "pnpm": "10.34.9"
   },
   "scripts": {
     "build": "nuxt build",
@@ -16,24 +16,24 @@
     "start": "node .output/server/index.mjs"
   },
   "devDependencies": {
-    "@nuxt/content": "^3.12.0",
+    "@nuxt/content": "^3.17.0",
     "@nuxtjs/tailwindcss": "^6.14.0",
     "@types/node": "^24.1.0",
-    "@typescript-eslint/parser": "^6.21.0",
+    "@typescript-eslint/parser": "^8.74.0",
     "eslint": "^10.2.0",
     "eslint-config-prettier": "^9.1.2",
     "eslint-plugin-prettier": "^5.5.3",
-    "nuxt": "^4.5.2",
+    "nuxt": "^4.7.1",
     "prettier": "^3.6.2",
-    "sass": "^1.89.2",
+    "sass": "^1.108.2",
     "typescript": "^5.8.3"
   },
   "dependencies": {
     "better-sqlite3": "^12.5.0",
     "date-fns": "^4.1.0",
     "motion-v": "^1.6.1",
-    "uuid": "^11.1.0",
+    "uuid": "^11.1.1",
     "vue3-touch-events": "^5.0.13"
   },
-  "packageManager": "pnpm@10.14.0+sha512.ad27a79641b49c3e481a16a805baa71817a04bbe06a38d17e60e2eaee83f6a146c6a688125f5792e48dd5ba30e7da52a5cda4c3992b9ccf333f9ce223af84748"
+  "packageManager": "pnpm@10.34.9+sha512.f49b5a8ea0fdedb44bb3c0c1d6575092a53c2950d95b7ad15df11f17974877a2de3a01c07e934e9b28ce716e51c09a94962c7306d09be2e1e4b18a8c8762fd32"
 }
