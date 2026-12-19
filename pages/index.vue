@@ -1,8 +1,7 @@
 <script setup lang="ts">
-import {onMounted} from "vue";
-import {AnimatePresence} from "motion-v";
+import { onMounted } from "vue";
+import { AnimatePresence } from "motion-v";
 import useProgress from "~/composables/useProgress";
-import DownloadResumeComponent from "~/components/DownloadResumeComponent.vue";
 import AnimateInComponent from "~/components/animation/AnimateInComponent.vue";
 
 const { progress } = useProgress();
@@ -30,7 +29,7 @@ const checkAndUpdateStyledClass = () => {
   } else {
     document.body.classList.remove("styled");
   }
-}
+};
 
 onMounted(() => {
   watchEffect(() => {
@@ -79,9 +78,6 @@ onMounted(() => {
           >
             <div class="flex justify-between items-center">
               <a href="/" class="no-underline">~/</a>
-              <DownloadResumeComponent>
-                <SvgIconComponent class="inline" name="arrow-down" />&nbsp;CV
-              </DownloadResumeComponent>
             </div>
           </AnimateInComponent>
         </AnimatePresence>
@@ -122,21 +118,6 @@ onMounted(() => {
                       </AnimateInComponent>
                       <AnimateInComponent v-if="progress > 75" display="inline">
                         <SvgIconComponent name="github" />
-                      </AnimateInComponent>
-                    </AnimatePresence>
-                  </a>
-                </li>
-                <li class="p-0">
-                  <a href="/assets/Bernard-CV.pdf" download>
-                    <AnimatePresence>
-                      <AnimateInComponent
-                        v-if="progress <= 75"
-                        display="inline"
-                        class="whitespace-nowrap"
-                      >
-                        <DownloadResumeComponent>
-                          Download my Resume
-                        </DownloadResumeComponent>
                       </AnimateInComponent>
                     </AnimatePresence>
                   </a>
